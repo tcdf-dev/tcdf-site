@@ -1,0 +1,651 @@
+{
+ "Site": [
+  [
+   "Key",
+   "Value",
+   "Notes"
+  ],
+  [
+   "site_title",
+   "TradeCred Depositors Forum (TCDF)",
+   "Browser tab title"
+  ],
+  [
+   "meta_description",
+   "The TradeCred Depositors Forum is an independent, voluntary, non-profit association of depositors who placed funds through the TradeCred platform and are awaiting repayment.",
+   "Search-engine summary"
+  ],
+  [
+   "brand_short",
+   "TCDF",
+   "Logo badge"
+  ],
+  [
+   "brand_name",
+   "TradeCred Depositors Forum",
+   "Name in header"
+  ],
+  [
+   "top_notice_title",
+   "Identity Protection Policy",
+   "Bold part of the top bar"
+  ],
+  [
+   "top_notice_text",
+   "The identities of all members and office-bearers are strictly confidential and protected.",
+   "Rest of the top bar"
+  ],
+  [
+   "hero_eyebrow",
+   "Voluntary · Independent · Non-profit",
+   "Small line above the main title"
+  ],
+  [
+   "hero_title",
+   "TradeCred Depositors Forum",
+   "Main title"
+  ],
+  [
+   "hero_text",
+   "An independent association of individuals and entities who placed funds through the online platform “TradeCred” and have not received due repayments. We represent depositors’ collective interests through lawful, documented channels.",
+   "Intro paragraph"
+  ],
+  [
+   "hero_button_1_label",
+   "Depositor verification",
+   ""
+  ],
+  [
+   "hero_button_1_link",
+   "#Contact",
+   "# + section ID, or a full https:// link"
+  ],
+  [
+   "hero_button_2_label",
+   "View claims tracker",
+   ""
+  ],
+  [
+   "hero_button_2_link",
+   "#Claims_Tracker",
+   ""
+  ],
+  [
+   "nav_cta_section",
+   "Contact",
+   "Section ID shown as the dark button in the menu"
+  ],
+  [
+   "form_url",
+   "https://docs.google.com/forms/d/e/1FAIpQLSeImGSDAcx1TsQpf-mwZ2Ft-pTnSNEG8tqwxilyBKpPr3i_Og/viewform",
+   "Google Form link"
+  ],
+  [
+   "form_embed_url",
+   "https://docs.google.com/forms/d/e/1FAIpQLSeImGSDAcx1TsQpf-mwZ2Ft-pTnSNEG8tqwxilyBKpPr3i_Og/viewform?embedded=true",
+   "Google Form embed link"
+  ],
+  [
+   "contact_email",
+   "info@tcdf.org.in",
+   ""
+  ],
+  [
+   "last_updated_label",
+   "Last updated:",
+   "Text before the tracker date"
+  ],
+  [
+   "footer_notice",
+   "**Identity Protection Notice.** The identities of all individuals associated with the Forum — members, the Steering Committee, the Legal Advisor & Authorised Representative, and the Chief Negotiator — are strictly protected and never published.",
+   ""
+  ],
+  [
+   "footer_text_1",
+   "The TradeCred Depositors Forum is a voluntary association of persons. It is not affiliated with TradeCred, Ikshavaku Software Ventures India Pvt. Ltd., or any related entity.",
+   ""
+  ],
+  [
+   "footer_text_2",
+   "Information on this website is based on public records and statutory provisions and is provided for general information only. It is not legal advice.",
+   ""
+  ],
+  [
+   "footer_copyright",
+   "TradeCred Depositors Forum",
+   "Shown after ©, year is automatic"
+  ]
+ ],
+ "Sections": [
+  [
+   "ID",
+   "Nav_Label",
+   "Heading",
+   "Intro",
+   "Show"
+  ],
+  [
+   "Who_We_Are",
+   "Who We Are",
+   "Who We Are & Our Purpose",
+   "",
+   "TRUE"
+  ],
+  [
+   "Why_The_Forum",
+   "Why the Forum",
+   "Why the Forum",
+   "The structural advantages of acting together, and the safeguards that protect every member.",
+   "TRUE"
+  ],
+  [
+   "Corporate_Registry",
+   "Corporate Registry (MCA)",
+   "TradeCred & Related Corporate Entities",
+   "A factual summary drawn from public Ministry of Corporate Affairs (MCA) filings. Names of individual promoters and directors are intentionally omitted; the focus is on corporate entities only.",
+   "TRUE"
+  ],
+  [
+   "Legal_Framework",
+   "Legal & Regulatory Framework",
+   "Legal & Regulatory Framework",
+   "An educational overview of the statutory framework for depositor protection in India. This is general information, not legal advice. Whether any provision applies in a particular case is for the competent authorities and courts to decide.",
+   "TRUE"
+  ],
+  [
+   "Claims_Tracker",
+   "Claims Tracker",
+   "Membership & Claims Tracker",
+   "",
+   "TRUE"
+  ],
+  [
+   "Updates",
+   "Updates",
+   "Updates — Forum Actions & Responses",
+   "",
+   "TRUE"
+  ],
+  [
+   "Contact",
+   "Contact / Join",
+   "Contact Us & Depositor Verification",
+   "",
+   "TRUE"
+  ]
+ ],
+ "Who_We_Are": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "heading",
+   "Identity",
+   ""
+  ],
+  [
+   "paragraph",
+   "",
+   "The TradeCred Depositors Forum (TCDF) is an independent, voluntary association of individuals and entities who placed funds through the online platform “TradeCred”, operated by Ikshavaku Software Ventures India Pvt. Ltd., and have not received due repayments."
+  ],
+  [
+   "heading",
+   "Legal status",
+   ""
+  ],
+  [
+   "paragraph",
+   "",
+   "The Forum is a voluntary association of persons. It is **not** a company, society, trust or partnership. It does not carry on business or make profit, and it is not affiliated with TradeCred or any of its related entities."
+  ],
+  [
+   "column_break",
+   "",
+   ""
+  ],
+  [
+   "heading",
+   "Our lawful objectives",
+   ""
+  ],
+  [
+   "bullet",
+   "",
+   "Representing members’ collective interests before investigating agencies, law enforcement (Police, EOW, SFIO, CBI, ED), regulators (RBI, SEBI, MCA) and courts."
+  ],
+  [
+   "bullet",
+   "",
+   "Assisting members in preparing and filing complaints, claims and statutory representations."
+  ],
+  [
+   "bullet",
+   "",
+   "Engaging in lawful negotiation and mediation with entities holding or responsible for depositors’ funds."
+  ],
+  [
+   "bullet",
+   "",
+   "Gathering, organising and preserving documentary evidence, and keeping members informed of developments."
+  ],
+  [
+   "end_columns",
+   "",
+   ""
+  ],
+  [
+   "callout",
+   "Privacy commitment",
+   "All personal records are kept strictly confidential, used solely for lawful representation, and never published."
+  ]
+ ],
+ "Why_The_Forum": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "card",
+   "Coordinated representation & resource pooling",
+   "Structured legal and regulatory filings and shared operational costs, rather than isolated individual efforts."
+  ],
+  [
+   "card",
+   "Your rights remain yours",
+   "Joining the Forum does not waive or restrict any member’s independent legal rights or ongoing complaints."
+  ],
+  [
+   "card",
+   "No unilateral settlements",
+   "No office-bearer or representative can settle, compromise or withdraw a member’s claim on their behalf. A settlement binds a member only if that member accepts it in writing."
+  ],
+  [
+   "card",
+   "Zero handling of claim funds",
+   "The Forum does not collect, hold or route any member’s recovered or settlement funds. Any payout goes directly to the individual depositor, unless a court or competent authority directs otherwise."
+  ],
+  [
+   "card",
+   "Voluntary participation",
+   "Members may withdraw from the Forum at any time by written notice."
+  ],
+  [
+   "card_muted",
+   "Office-bearers by role only",
+   "The Forum is served by a Steering Committee, a Legal Advisor & Authorised Representative, and a Chief Negotiator. Their identities are protected and never published."
+  ]
+ ],
+ "Corporate_Registry": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "heading",
+   "Operational overview",
+   ""
+  ],
+  [
+   "paragraph",
+   "",
+   "Depositors placed funds through [www.tradecred.com](https://www.tradecred.com). On user dashboards, balances were shown as “Wallets”, and allocations were shown as “MicroDeals” backed by Confirmation of Purchase (CoP) documents. Platform documentation describes collection and investor “escrow” accounts operated by a separate entity, and refers to a trusteeship entity in connection with investor deposits. The entities below are those recorded in the public registry in connection with this structure."
+  ],
+  [
+   "table",
+   "",
+   "Entities"
+  ],
+  [
+   "source",
+   "",
+   "Source: MCA public registry. Particulars can be checked independently on the [MCA portal](https://www.mca.gov.in) using the CIN / LLPIN."
+  ]
+ ],
+ "Entities": [
+  [
+   "Entity",
+   "CIN / LLPIN",
+   "Registered office",
+   "Role"
+  ],
+  [
+   "Ikshavaku Software Ventures India Private Limited",
+   "U74999MH2018PTC309796",
+   "703 & 704, Midas Sahar Plaza, Building No. 1, M.V. Road, Near Kohinoor Continental, Andheri (East), Mumbai – 400059",
+   "Primary operating company owning and running www.tradecred.com"
+  ],
+  [
+   "Shimshon Advisory Private Limited",
+   "U74110MH2020PTC348401",
+   "601, Gayatri CHS Ltd., Jayraj Nagar, Vazira Naka, Borivali (West), Mumbai – 400092",
+   "Entity operating the designated collection and investor “escrow” accounts"
+  ],
+  [
+   "Credas Trusteeship Service Private Limited",
+   "U74999MH2020PTC348484",
+   "410, Bhaveshwar Arcade Annexe, Opp. Shreyas Cinema, L.B.S. Marg, Ghatkopar (West), Mumbai – 400086",
+   "Trusteeship entity referenced in connection with investor deposits"
+  ],
+  [
+   "Kimuro Solutions (OPC) Private Limited",
+   "U51909MH2019OPC325658",
+   "Flat No. 1801, Plot No. 40, 42 & 43, Sector 15, Ghansoli, Navi Mumbai – 400701",
+   "Related corporate entity within the group structure"
+  ],
+  [
+   "JKR Platforms LLP",
+   "ABA-1125",
+   "Flat No. A, Plot No. 5/3, Ramappa Nagar, 2nd Cross Street, Perungudi, Chennai – 600096",
+   "Related entity operating www.incomebazaar.com"
+  ]
+ ],
+ "Legal_Framework": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "accordion_open",
+   "RBI & SEBI regulatory frameworks",
+   ""
+  ],
+  [
+   "paragraph",
+   "",
+   "Several financial activities in India may be carried on only with registration or authorisation from the relevant regulator:"
+  ],
+  [
+   "table",
+   "",
+   "Licensing"
+  ],
+  [
+   "fact",
+   "",
+   "The public lists of registered and authorised entities published by the RBI and SEBI do not list Ikshavaku Software Ventures India Pvt. Ltd. or its related entities under any of the regulated categories above."
+  ],
+  [
+   "accordion",
+   "Banning of Unregulated Deposit Schemes Act, 2019 (BUDS Act)",
+   ""
+  ],
+  [
+   "paragraph",
+   "",
+   "The BUDS Act defines a **“deposit”** broadly (Section 2(4)) and defines an **“unregulated deposit scheme”** as a deposit-taking scheme not registered under any regulatory framework listed in the Act’s First Schedule (Section 2(17)). A pooled investment arrangement in which depositors have no direct contractual relationship with the underlying trade debtors, and which is operated without First Schedule registration, may fall within these statutory definitions."
+  ],
+  [
+   "paragraph",
+   "",
+   "Key statutory protections for depositors under the Act include:"
+  ],
+  [
+   "bullet",
+   "",
+   "**Section 3** — a ban on soliciting and accepting unregulated deposits."
+  ],
+  [
+   "bullet",
+   "",
+   "**Section 12** — statutory priority of depositors’ claims over other unsecured debts."
+  ],
+  [
+   "bullet",
+   "",
+   "**Sections 14–19** — provisional attachment and realisation of assets by the Competent Authority and the Designated Court."
+  ],
+  [
+   "bullet",
+   "",
+   "**Section 28** — offences under the Act are cognizable and non-bailable."
+  ],
+  [
+   "accordion",
+   "Maharashtra Protection of Interest of Depositors (in Financial Establishments) Act, 1999 (MPID Act) & State PID laws",
+   ""
+  ],
+  [
+   "paragraph",
+   "",
+   "Under Section 2(d) of the MPID Act, an entity that accepts deposits from the public under a scheme or arrangement with promised returns is a **“Financial Establishment”**. Other States have enacted equivalent Protection of Interest of Depositors laws."
+  ],
+  [
+   "paragraph",
+   "",
+   "Statutory remedies under the MPID Act include:"
+  ],
+  [
+   "bullet",
+   "",
+   "**Sections 4, 5 & 8** — attachment by the Government / Competent Authority of properties of the establishment, and of transferees who received property otherwise than in good faith."
+  ],
+  [
+   "bullet",
+   "",
+   "**Sections 6 & 7** — exclusive jurisdiction of the Designated Court for realisation of assets and equitable distribution among depositors."
+  ],
+  [
+   "bullet",
+   "",
+   "**Section 14** — the Act has overriding effect over other laws."
+  ],
+  [
+   "end_accordion",
+   "",
+   ""
+  ],
+  [
+   "heading",
+   "Official regulatory & grievance portals",
+   ""
+  ],
+  [
+   "table",
+   "",
+   "Portals"
+  ]
+ ],
+ "Licensing": [
+  [
+   "Activity",
+   "Statutory requirement"
+  ],
+  [
+   "Invoice discounting / factoring",
+   "*Factoring Regulation Act, 2011*, Section 3(1)"
+  ],
+  [
+   "Payment systems, wallets and payment aggregation",
+   "*Payment and Settlement Systems Act, 2007*, Section 4(1); RBI Master Directions on Prepaid Payment Instruments and on Payment Aggregators"
+  ],
+  [
+   "Peer-to-peer lending",
+   "RBI *Non-Banking Financial Company – Peer to Peer Lending Platform Directions, 2017*"
+  ],
+  [
+   "Collective investment schemes",
+   "*SEBI (Collective Investment Schemes) Regulations, 1999*, Regulation 3"
+  ],
+  [
+   "Alternative investment funds",
+   "*SEBI (Alternative Investment Funds) Regulations, 2012*, Regulation 3(1)"
+  ],
+  [
+   "Debenture trusteeship",
+   "*SEBI (Debenture Trustees) Regulations, 1993*, Regulation 3"
+  ]
+ ],
+ "Portals": [
+  [
+   "Portal",
+   "Link",
+   "Purpose",
+   "Helpline"
+  ],
+  [
+   "RBI Sachet",
+   "https://sachet.rbi.org.in",
+   "Reporting unauthorised deposit schemes to the State Level Coordination Committee (SLCC)",
+   ""
+  ],
+  [
+   "SEBI Market Intelligence",
+   "https://mi.sebi.gov.in",
+   "Reporting unregistered online investment / debt platforms",
+   ""
+  ],
+  [
+   "RBI Complaint Management System",
+   "https://cms.rbi.org.in",
+   "Complaints involving banks and payment intermediaries",
+   "14440"
+  ],
+  [
+   "National Cyber Crime Reporting Portal",
+   "https://cybercrime.gov.in",
+   "Reporting online financial defaults and disputes",
+   "1930"
+  ],
+  [
+   "National Consumer Helpline",
+   "https://consumerhelpline.gov.in",
+   "Consumer grievance redressal",
+   "1915"
+  ],
+  [
+   "Niyamit Nivesh",
+   "https://niyamitnivesh.in",
+   "Government of India portal on the BUDS Act, 2019",
+   ""
+  ]
+ ],
+ "Claims_Tracker": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "metrics",
+   "Total enrolled members",
+   "Total claimed amount (INR)"
+  ],
+  [
+   "disclaimer",
+   "Self-declared figures.",
+   "The total claimed amount reflects the aggregate figures stated by members as of the date they signed their respective Memorandum of Understanding (MoU) / Signatory Addendum."
+  ],
+  [
+   "disclaimer",
+   "No verification of exact returns.",
+   "The Forum does not independently audit, verify or certify the exact contractual returns or interest calculations claimed by individual depositors."
+  ],
+  [
+   "disclaimer",
+   "Dynamic updates.",
+   "Both the member count and the claimed amount are dynamic figures, updated periodically as new depositors complete verification and join the Forum, or as records are updated."
+  ]
+ ],
+ "Tracker_Metrics": [
+  [
+   "Total_Members",
+   "Total_Claimed_Amount",
+   "Last_Updated_Date"
+  ],
+  [
+   "0",
+   "0",
+   "2026-12-21"
+  ]
+ ],
+ "Updates": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "updates_feed",
+   "",
+   "No updates yet."
+  ]
+ ],
+ "Forum_Updates": [
+  [
+   "Date",
+   "Category",
+   "Title",
+   "Summary",
+   "Reference_Link"
+  ],
+  [
+   "2026-12-21",
+   "Forum Notice",
+   "Website launched",
+   "The Forum's official website is now live.",
+   ""
+  ]
+ ],
+ "Contact": [
+  [
+   "Type",
+   "Heading",
+   "Text"
+  ],
+  [
+   "heading",
+   "For aggrieved depositors",
+   ""
+  ],
+  [
+   "notice",
+   "",
+   "Submitting this form is strictly for initial verification of depositor status and does **not** constitute automatic enrolment in the TradeCred Depositors Forum. Formal admission and access to the Forum's Constitution and MoU are granted only after document verification and execution of the Signatory Addendum. All information and documents submitted are kept strictly confidential."
+  ],
+  [
+   "paragraph",
+   "",
+   "The form asks for your full name, a WhatsApp-enabled phone number, and your Confirmation of Purchase (CoP) document as a PDF. Uploading a file requires signing in with a Google account."
+  ],
+  [
+   "form_button",
+   "Open the verification form",
+   ""
+  ],
+  [
+   "form_embed",
+   "",
+   "The verification form will appear here."
+  ],
+  [
+   "notice",
+   "",
+   "Submitting this form is strictly for initial verification of depositor status and does **not** constitute automatic enrolment in the TradeCred Depositors Forum. Formal admission and access to the Forum's Constitution and MoU are granted only after document verification and execution of the Signatory Addendum. All information and documents submitted are kept strictly confidential."
+  ],
+  [
+   "column_break",
+   "",
+   ""
+  ],
+  [
+   "card",
+   "For media, regulators & authorities",
+   "For inquiries from media representatives, regulatory bodies, investigating agencies, or government authorities, please write to us at [**info@tcdf.org.in**](mailto:info@tcdf.org.in)."
+  ],
+  [
+   "card_muted",
+   "Governance documents",
+   "The Forum’s Constitution and Memorandum of Understanding are not published. They are shared privately with verified prospective members after initial verification."
+  ],
+  [
+   "end_columns",
+   "",
+   ""
+  ]
+ ]
+}

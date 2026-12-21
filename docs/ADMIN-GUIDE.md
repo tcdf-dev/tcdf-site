@@ -1,58 +1,38 @@
 # TCDF website — admin guide
 
-The website reads two tabs of one Google Sheet. Edit the Sheet and the site changes by itself, usually within 5 minutes (Google caches published sheets). No code needs to change.
+All text on the website comes from the Google Sheet **TCDF Website Data** in the TCDF Google account. Nobody needs to touch code.
 
-**Everything in this Sheet is public.** Never put member names, phone numbers, claim details or internal discussion in it.
+## Updating the website
 
-## One-time setup (Sheet)
+1. Open **TCDF Website Data** while signed in as the TCDF account.
+2. Edit any tab. The **Instructions** tab explains every tab and column.
+3. Menu **TCDF Website → Publish to website**. The site updates in about 1–2 minutes.
 
-1. Signed in as the TCDF Google account, create a new Google Sheet named **TCDF Website Data**.
-2. Rename the first tab to `Tracker_Metrics`. Add a second tab named `Forum_Updates`.
-3. Into each tab, paste the header row from `sheet-templates/` (or use File → Import → Upload → "Replace current sheet"):
-   - `Tracker_Metrics`: `Total_Members | Total_Claimed_Amount | Last_Updated_Date`
-   - `Forum_Updates`: `Date | Category | Title | Summary | Reference_Link`
-4. File → Share → **Publish to web**. Under "Link", pick `Tracker_Metrics` and **Comma-separated values (.csv)**, then Publish. Copy the link.
-5. Repeat step 4 for `Forum_Updates`. Copy that link too.
-6. Put the two links in `js/config.js` as `METRICS_CSV` and `UPDATES_CSV` (the developer does this once).
+Before publishing, the script checks the wording rules and refuses to publish if a banned word (scam, fraud, fraudster, cheat, ponzi, criminal) appears anywhere. **Check content (no publish)** runs the same check without publishing.
 
-Keep the Sheet's normal sharing set to **Restricted**. "Publish to web" only exposes the two tabs as read-only CSV.
+## Tabs
 
-## Updating the claims tracker
-
-Edit row 2 of `Tracker_Metrics`:
-
-| Column | What to enter | Example |
-|---|---|---|
-| Total_Members | Whole number | `128` |
-| Total_Claimed_Amount | Number in rupees, no ₹ needed | `245000000` |
-| Last_Updated_Date | Date, `YYYY-MM-DD` preferred | `2026-12-21` |
-
-The site shows the amount in Indian format (₹24,50,00,000).
-
-## Publishing an update
-
-Add a new row anywhere in `Forum_Updates`. The site sorts by date, newest first.
-
-| Column | Notes |
+| Tab | What it controls |
 |---|---|
-| Date | `YYYY-MM-DD` preferred (`21/12/2026` also works — day first) |
-| Category | One of: `Regulatory Filing`, `Law Enforcement`, `Authority Response`, `Forum Notice` |
-| Title | Short, factual headline |
-| Summary | One or two factual sentences |
-| Reference_Link | Optional. Must start with `https://` |
+| Site | Title, top notice, intro, hero buttons, footer, form links, contact email |
+| Sections | Menu and section order, headings, intros, show/hide |
+| Who_We_Are, Why_The_Forum, Corporate_Registry, Legal_Framework, Claims_Tracker, Updates, Contact | The body of each section, as rows of `Type | Heading | Text` |
+| Entities, Licensing, Portals | Tables shown inside sections |
+| Tracker_Metrics | Member count, claimed amount, last-updated date |
+| Forum_Updates | The updates feed |
 
-To remove an update, delete its row.
+**Everything in every tab except Instructions is public.** Never put member data or internal notes in the Sheet.
 
-**Wording rules (from the Forum's editorial policy):** state documented facts only; no names of individuals; do not use words such as "scam", "fraud", "fraudster", "cheat", "ponzi" or "criminal"; no unverified allegations.
+## How publishing works
 
-## One-time setup (verification form)
+The Apps Script in the Sheet (source: `apps-script/Code.gs`) turns every tab into one file, `data/content.json`, and commits it to the GitHub repository `tcdf-dev/tcdf-site` as tcdf-dev. GitHub Pages then rebuilds the site. Every publish is a commit, so earlier versions can always be recovered from the repository history.
 
-1. Signed in as the TCDF Google account, create a Google Form named **TCDF Depositor Verification**.
-2. Paste the verification notice (from the website's Contact section) into the form description.
-3. Add questions:
-   - **Full Name** — Short answer — Required.
-   - **Phone Number (WhatsApp-enabled)** — Short answer — Required — ⋮ → Response validation → Regular expression → Matches → `^\+?[0-9 ]{10,15}$`.
-   - **Confirmation of Purchase (CoP) Document** — File upload — Allow only specific file types: **PDF** — max 1 file — Required.
-4. Settings → Responses: leave "Collect email addresses" off unless wanted. File upload forces respondents to sign in to Google; that is expected.
-5. Uploaded files go to a Drive folder that Google creates automatically, owned by the TCDF account. Do **not** share that folder; open Drive → the folder → Share and confirm "General access" is **Restricted**.
-6. Send → link icon → copy → that is `FORM_URL`. Send → `<>` icon → copy the `src="…"` value → that is `FORM_EMBED_URL`. Both go in `js/config.js`.
+The script uses a fine-grained GitHub token limited to this one repository (Contents: read and write). It is stored in the script's private properties, never in a cell. To replace it: **TCDF Website → Set GitHub token**. Tokens expire; when publishing reports error 401, create a new token (GitHub → tcdf-dev → Settings → Developer settings → Fine-grained tokens) and set it again.
+
+## Undo
+
+**TCDF Website → Load current website into this Sheet** overwrites the tabs with what is live. To go back further, restore an older `data/content.json` from the GitHub history.
+
+## Verification form
+
+The Google Form **TCDF Depositor Verification** (TCDF account) collects name, WhatsApp number and the CoP PDF. Uploaded PDFs go to the private Drive folder "TCDF Depositor Verification (File responses)". Keep that folder's sharing set to Restricted.
